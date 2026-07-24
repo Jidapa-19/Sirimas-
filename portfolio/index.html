@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio | ศิริมาศ อิ่นคำมา</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    color:#333;
+    line-height:1.7;
+}
+
+header{
+    background:#222;
+    color:white;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+header h1{
+    font-size:28px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#FFD700;
+}
+
+.hero{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:60px;
+    padding:70px 10%;
+    background:white;
+    flex-wrap:wrap;
+}
+
+.hero img{
+    width:320px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+.hero-text{
+    max-width:550px;
+}
+
+.hero-text h2{
+    font-size:42px;
+    color:#222;
+}
+
+.hero-text h3{
+    color:#777;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    margin-bottom:15px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:#222;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    margin-top:15px;
+}
+
+section{
+    padding:60px 10%;
+}
+
+.title{
+    text-align:center;
+    font-size:32px;
+    margin-bottom:40px;
+    color:#222;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.skill{
+    background:white;
+    padding:25px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.skill:hover{
+    transform:translateY(-8px);
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+table td{
+    padding:15px;
+    border:1px solid #ddd;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:40px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Portfolio</h1>
+
+<nav>
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#skills">Skills</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<img src="fo.jpg" alt="Profile">
+
+<div class="hero-text">
+
+<h2>นางสาว ศิริมาศ อิ่นคำมา</h2>
+
+<h3>ชื่อเล่น : โฟร์วิว</h3>
+
+<p>
+นักศึกษาชั้นปีที่ 4
+คณะการจัดการธุรกิจอาหาร
+สาขาการจัดการธุรกิจอาหาร
+สถาบันการจัดการปัญญาภิวัฒน์
+</p>
+
+<p><b>อายุ :</b> 21 ปี</p>
+
+<p><b>GPA :</b> 4.00</p>
+
+<a href="#contact" class="btn">Contact Me</a>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="title">About Me</h2>
+
+<div class="card">
+
+<p>
+สวัสดีค่ะ ดิฉันชื่อ <b>นางสาว ศิริมาศ อิ่นคำมา</b>
+ชื่อเล่น <b>โฟร์วิว</b>
+ปัจจุบันกำลังศึกษาชั้นปีที่ 4
+คณะการจัดการธุรกิจอาหาร
+สาขาการจัดการธุรกิจอาหาร
+สถาบันการจัดการปัญญาภิวัฒน์
+มีความรับผิดชอบ เรียนรู้สิ่งใหม่ได้รวดเร็ว
+สามารถทำงานร่วมกับผู้อื่นได้ดี
+และพร้อมพัฒนาตนเองอยู่เสมอ
+</p>
+
+</div>
+
+</section>
+
+<section id="education">
+
+<h2 class="title">Education</h2>
+
+<table>
+
+<tr>
+<td><b>สถาบัน</b></td>
+<td>สถาบันการจัดการปัญญาภิวัฒน์ (PIM)</td>
+</tr>
+
+<tr>
+<td><b>คณะ</b></td>
+<td>การจัดการธุรกิจอาหาร</td>
+</tr>
+
+<tr>
+<td><b>สาขา</b></td>
+<td>การจัดการธุรกิจอาหาร</td>
+</tr>
+
+<tr>
+<td><b>ชั้นปี</b></td>
+<td>ปีที่ 4</td>
+</tr>
+
+<tr>
+<td><b>เกรดเฉลี่ย</b></td>
+<td>4.00</td>
+</tr>
+
+</table>
+
+</section>
+
+<section id="skills">
+
+<h2 class="title">Skills</h2>
+
+<div class="skills">
+
+<div class="skill">
+<h3>Microsoft Office</h3>
+<p>Word / Excel / PowerPoint</p>
+</div>
+
+<div class="skill">
+<h3>Canva</h3>
+<p>Graphic Design</p>
+</div>
+
+<div class="skill">
+<h3>Procreate</h3>
+<p>Digital Illustration</p>
+</div>
+
+<div class="skill">
+<h3>Communication</h3>
+<p>Teamwork & Learning</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Hobbies</h2>
+
+<div class="card">
+
+<ul>
+<li>🎬 ดูหนัง</li>
+<li>🎵 ฟังเพลง</li>
+<li>📖 เรียนรู้สิ่งใหม่ ๆ</li>
+</ul>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title">Contact</h2>
+
+<table>
+
+<tr>
+<td>ชื่อ</td>
+<td>นางสาว ศิริมาศ อิ่นคำมา</td>
+</tr>
+
+<tr>
+<td>ชื่อเล่น</td>
+<td>โฟร์วิว</td>
+</tr>
+
+<tr>
+<td>อายุ</td>
+<td>21 ปี</td>
+</tr>
+
+<tr>
+<td>Email</td>
+<td>your@email.com</td>
+</tr>
+
+<tr>
+<td>Phone</td>
+<td>08X-XXX-XXXX</td>
+</tr>
+
+</table>
+
+</section>
+
+<footer>
+
+<h3>Portfolio</h3>
+
+<p>© 2026 Sirimas Inkhamma</p>
+
+</footer>
+
+</body>
+</html>
